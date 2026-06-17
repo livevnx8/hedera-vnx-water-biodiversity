@@ -1,0 +1,29 @@
+{
+  "name": "hedera-vnx-water-biodiversity",
+  "version": "0.1.0",
+  "description": "VNX BitLattice verification swarm: Water / Biodiversity Credit",
+  "type": "module",
+  "main": "./dist/src/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "test": "NODE_OPTIONS='--experimental-vm-modules' jest --verbose",
+    "demo": "tsx scripts/demo.ts",
+    "demo:high-tps-driver": "tsx scripts/high-tps-driver.ts",
+    "live-data:smoke": "tsx scripts/live-fetch-smoke.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@hashgraph/sdk": "^2.60.1",
+    "commander": "^12.1.0",
+    "hedera-vnx-paid-swarm": "file:../hedera-vnx-paid-swarm"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.14",
+    "jest": "^29.7.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
